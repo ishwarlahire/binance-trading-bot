@@ -1,0 +1,17 @@
+def validate_side(side):
+    side=side.upper()
+    if side not in ['BUY','SELL']:
+        raise ValueError('side must be BUY or SELL')
+    return side
+
+def validate_type(order_type):
+    order_type=order_type.upper()
+    if order_type not in ['MARKET','LIMIT']:
+        raise ValueError('type must be MARKET or LIMIT')
+    return order_type
+
+def validate_qty(qty):
+    qty=float(qty)
+    if qty<=0:
+        raise ValueError('quantity must be greater than 0')
+    return qty
